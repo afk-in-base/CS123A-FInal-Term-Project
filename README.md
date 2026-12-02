@@ -26,6 +26,9 @@ Libraries:
 8. Train and evaluate a DT and RF
 
 ## Results
+<img width="1220" height="551" alt="Decision_Tree_Updated" src="https://github.com/user-attachments/assets/18c2efae-19b2-4cc8-8580-07222beda10e" />
+<img width="1530" height="324" alt="RF_Metrics" src="https://github.com/user-attachments/assets/cb826c21-8479-4ef4-9c4b-238e389ebc06" />
+<img width="930" height="810" alt="Confusion_Matrix" src="https://github.com/user-attachments/assets/8895b5d2-5fab-47ef-853c-b92660226347" />
 
 ## How to run
 Install all necessary libraries
